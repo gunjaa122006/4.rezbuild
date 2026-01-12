@@ -1,0 +1,36 @@
+John Smith
+Senior Software Engineer
+
+EXPERIENCE
+
+Senior Software Engineer | Tech Solutions Inc. | 2020 - Present
+• Led development of microservices architecture using Python, Django, and Docker
+• Implemented CI/CD pipelines with Jenkins and GitLab, reducing deployment time by 40%
+• Collaborated with cross-functional teams to deliver scalable cloud solutions on AWS
+• Mentored junior developers and conducted code reviews to maintain high code quality
+• Built RESTful APIs serving 1M+ requests daily with 99.9% uptime
+
+Software Engineer | Innovation Labs | 2018 - 2020
+• Developed full-stack web applications using React, Node.js, and PostgreSQL
+• Optimized database queries resulting in 60% performance improvement
+• Participated in Agile sprints and daily standups with engineering team
+• Implemented automated testing with Jest and Pytest, improving code coverage to 85%
+• Contributed to open-source projects and technical documentation
+
+SKILLS
+
+Programming Languages: Python, JavaScript, TypeScript, Java, Go
+Web Technologies: React, Node.js, Django, Flask, HTML, CSS
+Databases: PostgreSQL, MongoDB, Redis, MySQL
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Kubernetes, Jenkins, GitLab CI/CD
+Tools & Practices: Git, Agile/Scrum, REST APIs, Microservices, TDD, Code Review
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+State University | 2014 - 2018
+
+CERTIFICATIONS
+
+AWS Certified Solutions Architect
+Docker Certified Associate

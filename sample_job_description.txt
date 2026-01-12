@@ -1,0 +1,44 @@
+Senior Full-Stack Engineer
+
+About the Role:
+We are seeking an experienced Senior Full-Stack Engineer to join our growing engineering team. You will be responsible for designing and implementing scalable web applications, working with modern technologies, and mentoring junior team members.
+
+Key Responsibilities:
+• Design and develop full-stack web applications using React and Node.js
+• Build and maintain microservices architecture with Docker and Kubernetes
+• Implement CI/CD pipelines and automated testing frameworks
+• Collaborate with product managers and designers in Agile environment
+• Write clean, maintainable code following best practices
+• Conduct code reviews and mentor junior engineers
+• Deploy and monitor applications on AWS cloud infrastructure
+• Optimize application performance and database queries
+• Participate in architectural decisions and technical planning
+
+Required Qualifications:
+• 5+ years of software engineering experience
+• Strong proficiency in JavaScript, TypeScript, and Python
+• Experience with React, Node.js, and modern web frameworks
+• Solid understanding of RESTful APIs and microservices design
+• Hands-on experience with Docker, Kubernetes, and container orchestration
+• Proficiency with AWS cloud services (EC2, S3, Lambda, RDS)
+• Experience with relational and NoSQL databases (PostgreSQL, MongoDB)
+• Strong knowledge of CI/CD tools (Jenkins, GitLab, GitHub Actions)
+• Excellent problem-solving and debugging skills
+• Experience with Agile/Scrum methodologies
+• Strong communication and collaboration skills
+
+Preferred Qualifications:
+• Experience with TypeScript and GraphQL
+• Knowledge of Redis for caching
+• AWS certifications
+• Open-source contributions
+• Experience with test-driven development (TDD)
+• Background in mentoring and technical leadership
+
+What We Offer:
+• Competitive salary and equity package
+• Remote-friendly work environment
+• Professional development opportunities
+• Health, dental, and vision insurance
+• 401(k) matching
+• Flexible PTO policy
